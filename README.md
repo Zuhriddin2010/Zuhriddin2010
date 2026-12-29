@@ -56,6 +56,22 @@
 
 
 
+graph TD
+
+A[Flutter App] --> B[FastAPI Backend]
+
+B --> C[Supabase]
+
+B --> D[Gemini API]
+
+C --> E[PostgreSQL]
+
+B --> F[Cloud Storage]
+
+B --> G[Analytics]
+
+
+
 
 
 
